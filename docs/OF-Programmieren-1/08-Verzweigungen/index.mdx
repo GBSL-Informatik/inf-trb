@@ -104,23 +104,7 @@ print('Gewürfelt: ' + str(wurf))
 
 Damit wir beim Ausführen etwas sehen, geben wir die "gewürfelte" Zahl aus.
 
-Es liegt nun auf der Hand, das wir irgendwie eine Bedingung der Form `wurf < 4` brauchen. So etwas hier würde aber nicht funktionieren:
-
-```py showLineNumbers
-from random import *
-
-wurf = randint(1, 6)
-print('Gewürfelt: ' + str(wurf))
-
-while wurf < 4:
-    print('Du hast gewonnen!')
-```
-
-Mit einem `while` wird der Körper (also das `print('Du hast gewonnen!')`) ja so lange wiederholt, wie die Bedingung `wurf < 4` gültig ist. Wenn wir nun also eine 4, 5 oder 6 würfen, dann ist diese Bedingung nie gültig – der Text `Du hast gewonnen!` wird also korrekterweise nie ausgegeben. Wenn wir aber eine 1, 2 oder 3 würfeln, dann ist diese Bedingung für immer gültig – wir hätten damit eine Endlosschleife.
-
-Wir brachen also ein neues Konstrukt, bei dem der Körper entweder 0x oder 1x ausgeführt wird: Wenn die Bedingung zutrifft, soll er (genau 1x) ausgeführt werden. Trifft sie nicht zu, soll er nicht (also 0x) ausgeführt werden. Das Stichwort hier lautet `if`.
-
-Die gute Nachricht: Wir können unseren vorherigen Versuch einfach kopieren und auf Zeile 5 das Wort `while` mit `if` ersetzen:
+Mit einem `if` können wir jetzt diese Bedingung umsetzen:
 
 ```py live_py slim
 from random import *
@@ -132,23 +116,15 @@ if wurf < 4:
     print('Du hast gewonnen!')
 ```
 
-:::key[while und if]
-while
-: Schleife (Wiederholung)
-: Körper wird null- bis unendlich-mal wiederholt
-if
-: Verzweigung (bedingte Ausführung)
-: Körper wird entweder null- oder einmal ausgeführt
-:::
-
 ::::aufgabe[Aufgabe 1]
-<TaskState id='95c3f287-86e8-47ae-aecc-10ff44281af2' />
+<TaskState id='bd376dbe-49d7-4f7c-bfd7-d4c336a886fc' />
 
 Entwickeln Sie eine leicht veränderte Version des obigen Würfelspiels: Diesmal gewinnt man, wenn man genau eine 5 würfelt.
-```py live_py id=864b0155-f601-4b98-82e7-aa6f752d9322
+
+```py live_py id=31a28f2a-412d-40e6-b2d7-4d3c25fd038a
 ```
 
-<Solution id='af9c03c2-4430-4406-9193-6b6297c36a93'>
+<Solution id='7279f18b-2853-4002-8873-2248767f398c'>
   ```py live_py readonly slim
   from random import *
 
@@ -164,13 +140,13 @@ Entwickeln Sie eine leicht veränderte Version des obigen Würfelspiels: Diesmal
 ::::
 
 ::::aufgabe[Aufgabe 2]
-<TaskState id='a2259efc-b2a7-4b88-a789-daa0fde49405' />
+<TaskState id='648ea702-299e-4ac0-ace9-c28a1f6b431b' />
 
 Ein solches Programm haben Sie auch bereits entwickelt: Es zeichnet ein beliebiges n-Eck mit einer Benutzereingabe für die Anzahl Ecken.
 
 Verändern Sie das Programm nun folgendermassen: Wird ein n-Eck mit höchstens 5 Ecken gezeichnet, soll es mit einem roten Stift gezeichnet werden. Bei mehr als 5 Ecken soll die Stiftfarbe grün gewählt werden.
 
-```py live_py id=1f13f567-bab5-43a9-8d4c-0bf96e82c9a6
+```py live_py id=cab96173-3572-48e1-a9f6-b0d36369e2ce
 from turtle import *
 
 n = int(input('Anzahl Ecken eingeben: '))
@@ -182,7 +158,7 @@ for i in range(n):
 done()
 ```
 
-<Solution id='298ced89-1121-4c40-94ea-a0f94c6b9b28'>
+<Solution id='8d502907-ebfd-4e18-b3ec-fa19f8040699'>
   ```py live_py readonly slim
   from turtle import *
 
@@ -277,30 +253,6 @@ done()
   ```
 </Solution>
 ::::
-
-## Sonst...
-Damit haben wir den **wenn**-Fall unseres Spiels abgedeckt: **Wenn** `wurf < 4`, dann soll der Text `Du hast gewonnen!` ausgegeben werden. Schön wäre es nun, wenn das Programm auch noch den **sonst**-Fall abdecken würde: **Sonst** soll der Text `Du hast verloren...` ausgegeben werden. Dazu brauchen wir lediglich das Wort `else`:
-
-```py live_py slim
-from random import *
-
-wurf = randint(1, 6)
-print('Gewürfelt: ' + str(wurf))
-
-if wurf < 4:
-    print('Du hast gewonnen!')
-else:
-    print('Du hast verloren...')
-```
-
-:::key[if und else]
-* Das `if`...
-  * ...darf mit oder ohne `else` verwendet werden, je nachdem, was mit dem Programm erreicht werden soll.
-  * ...trägt eine Bedingung (z.B. `wurf < 4`).
-* Das `else`...
-  * ...darf **nie ohne `if`** verwendet werden. Es ist immer der "Gegenpol" zu einem `if`.
-  * ...trägt keine Bedingung.
-:::
 
 ## Ausgabefenster
 
