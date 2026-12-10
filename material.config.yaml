@@ -23,6 +23,7 @@ pages: []
       - 08-Verzweigungen
       - 09-While
       - 10-Rueckgabewerte
+      - 11-Weihnachtslektion
       - 12-rekursion
       - 16-modulo
       - 15-Gruefnisch
@@ -58,6 +59,7 @@ pages: []
       - 08-Verzweigungen
       - 09-While
       - 10-Rueckgabewerte
+      - 11-Weihnachtslektion
       - 12-rekursion
       - 16-modulo
       - 15-Gruefnisch
@@ -86,6 +88,7 @@ pages: []
       - 07-Variablen/01-steckbrief.mdx
       - 09-While
       - 10-Rueckgabewerte
+      - 11-Weihnachtslektion
       - 12-rekursion
       - 16-modulo
       - 15-Gruefnisch
@@ -111,6 +114,7 @@ pages: []
       - _category_.yml
       - 09-While
       - 10-Rueckgabewerte
+      - 11-Weihnachtslektion
       - 12-rekursion
       - 16-modulo
       - 15-Gruefnisch
@@ -137,6 +141,7 @@ pages: []
       - 07-Variablen/01-steckbrief.mdx
       - 09-While
       - 10-Rueckgabewerte
+      - 11-Weihnachtslektion
       - 12-rekursion
       - 16-modulo
       - 15-Gruefnisch
@@ -163,6 +168,7 @@ pages: []
       - 07-Variablen/01-steckbrief.mdx
       - 09-While
       - 10-Rueckgabewerte
+      - 11-Weihnachtslektion
       - 12-rekursion
       - 16-modulo
       - 15-Gruefnisch
