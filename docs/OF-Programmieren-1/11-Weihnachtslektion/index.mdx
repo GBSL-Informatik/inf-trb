@@ -1,161 +1,220 @@
 ---
-title: 'Einstieg micro:bit'
+title: 'Adventszeit: micro:bit'
 sidebar_label: 'micro:bit'
 ---
 
-## Starten · Minute 0–6
+## micro:bit Hardware
 
-Heute programmieren Sie zu zweit einen kleinen Computer. Er kann Texte und Bilder anzeigen, auf Tastendrücke reagieren und Nachrichten funken. Wechseln Sie nach jeder Aufgabe, wer am Laptop arbeitet.
+Heute programmieren Sie zu zweit einen kleinen Computer. Der micro:bit Computer kann Texte und Bilder anzeigen, auf Tastendrücke reagieren und Nachrichten funken.
 
-### A. Lernen Sie Ihr Gerät kennen
+In dieser Stunde werden Sie einen eigenen Text darstellen lassen. Anschliessend werden Sie zwei kleine Spiele programmieren. Falls am Ende noch Zeit vorhanden ist werden Sie mit einem anderen Team gegenseitig Nachrichten übermitteln (funken und empfangen).
 
-<div style={{display: 'flex', flexWrap: 'wrap', gap: '1rem'}}>
-  <figure style={{flex: '1 1 230px', margin: 0}}>
-    <img src="https://cdn.sanity.io/images/ajwvhvgo/production/97d0aae4483c6acae040ee34512ae1459073455d-800x653.png?auto=format&fit=max&q=80" alt="Vorderseite: Nummer 1 zeigt Taste B, Taste A liegt links; Nummer 2 zeigt die LED-Matrix." />
-    <figcaption><strong>Vorderseite:</strong> ① Tasten A (links) und B (rechts), ② Display mit 25 LEDs.</figcaption>
-  </figure>
-  <figure style={{flex: '1 1 230px', margin: 0}}>
-    <img src="https://cdn.sanity.io/images/ajwvhvgo/production/e87a84e4547c396feba8e2f59f72cc3fdd332a65-800x646.png?auto=format&fit=max&q=80" alt="Rückseite: Nummer 6 zeigt USB, Nummer 15 die Reset-Taste." />
-    <figcaption><strong>Rückseite:</strong> ⑥ USB-Anschluss, ⑮ Reset-Taste (kurz drücken, um das Programm neu zu starten).</figcaption>
-  </figure>
-</div>
+### Lernen Sie Ihr Gerät kennen
 
-*Bilder: [Micro:bit Educational Foundation – Overview](https://www.microbit.org/get-started/features/overview/), CC BY-SA 4.0.* Die Abbildungen zeigen Version 2; bei Version 1 sehen einzelne Bauteile etwas anders aus.
+:::flex
+![① Tasten A (links) und B (rechts), ② Display mit 25 LEDs. --width=418px](./images/Vorderseite.png)
 
-Schliessen Sie den micro:bit mit dem USB-Datenkabel an Ihren Laptop an.
+::br
 
-### B. Öffnen Sie den Python-Editor
+![⑥ USB-Anschluss, ⑮ Reset-Taste (kurz drücken, um das Programm neu zu starten). --width=418px](./images/Rueckseite.png)
+:::
 
-**[→ Python-Editor öffnen](https://python.microbit.org/v/3/project)** (Chrome oder Edge verwenden).
+**Die micro:bits verbinden Sie mit dem USB-Kabel mit Ihrem Computer. Anschliessend können Sie die Computer mit Python programmieren.**
 
-![Offizielle nummerierte Editoransicht: 1 Referenz, 2 Code, 3 Simulator. Unten links befindet sich Send to micro:bit.](https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/19099604291/original/xUEbbBQryehaiZTmikCxw2O5xNJVQyUUBQ.png?1663937155=)
+### Öffnen Sie den Python-Editor
 
-| Bereich | Was machen Sie dort? |
-| --- | --- |
-| ① Links: Reference | Befehle und Beispiele nachschlagen. |
-| ② Mitte: Python-Code | Beispielcode markieren, ersetzen und bearbeiten. |
-| ③ Rechts: Simulator | Mit ▶ starten, A und B anklicken. |
+[**→ Python-Editor öffnen**](https://python.microbit.org/v/3/project) (Chrome oder Edge verwenden).
 
-### C. Übertragen Sie Ihr Programm
+Die Programme werden per "Send to micro:bit" an den Computer übertragen und dort dann ausgeführt.
+
+:::danger
+Nur mit dem Edge- oder Chrome-Browser funktioniert "Send to micro:bit" direkt ohne Umwege. Sonst müssen Sie jeweils selbst eine Datei auf den Computer verschieben.
+:::
+
+![--width=861px](./images/Programmieroberflaeche.png)
+
+| Bereich              | Was machen Sie dort?                                                    |
+| -------------------- | ----------------------------------------------------------------------- |
+| ① Links: Reference   | Hier können Befehle und Beispiele nachgeschaut werden.                  |
+| ② Mitte: Python-Code | Im Editor in der Mitte programmieren Sie Ihren Python Code              |
+| ③ Rechts: Simulator  | Mit ▶ starten. A und B anklicken, um das Verhalten der Tasten zu testen |
+| ④ Send to micro:bit  | Programm auf den micro:bit übertragen                                   |
+
+### Übertragen Sie Ihr Programm
 
 1. Schreiben Sie Ihren Code in Bereich ② und testen Sie ihn mit ▶ im Simulator.
 2. Klicken Sie unten links auf **Send to micro:bit**. Folgen Sie beim ersten Mal den Verbindungsanweisungen und wählen Sie das angeschlossene Gerät aus.
 3. Warten Sie, bis das Programm auf dem micro:bit startet. Wiederholen Sie das Übertragen nach jeder Änderung, die Sie auf dem echten Gerät testen möchten.
 
+:::danger
+Denken Sie daran, dass Sie Ihren Code erneut an den micro:bit senden, wenn Sie Anpassungen gemacht haben.
+:::
+
 ![Send to micro:bit: Schaltfläche unten links im Python-Editor.](https://cdn.sanity.io/images/ajwvhvgo/production/a683027f696e4166e4fd0064f11bbb8922dc7def-800x403.jpg?auto=format&fit=max&q=80)
 
-**Falls das direkte Übertragen nicht klappt:** Speichern Sie das Programm mit **Save** als `.hex`-Datei und ziehen Sie sie im Finder oder Explorer auf das Laufwerk `MICROBIT`. Prüfen Sie bei Problemen auch das USB-Datenkabel.
+*Editorbilder:* [*Python Editor Guide*](https://support.microbit.org/support/solutions/articles/19000135210-python-editor-guide) *und* [*Transfer code*](https://www.microbit.org/get-started/user-guide/transfer-code-to-the-microbit/)*, Micro:bit Educational Foundation.*
 
-*Editorbilder: [Python Editor Guide](https://support.microbit.org/support/solutions/articles/19000135210-python-editor-guide) und [Transfer code](https://www.microbit.org/get-started/user-guide/transfer-code-to-the-microbit/), Micro:bit Educational Foundation.*
+### Hinweise zu `while` und `sleep`
 
-## 1. Ihr Text auf dem Display · Minute 6–12
+![Semantik der neuen Elemente. --width=650px](data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20Segoe%20UI%2C%20Helvetica%2C%20Apple%20Color%20Emoji%2C%20Arial%2C%20sans-serif%2C%20Segoe%20UI%20Emoji%2C%20Segoe%20UI%20Symbol%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb\(13%2C%2013%2C%2013\)%22%20viewBox%3D%220%200%20640%20175%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%224%22%20y%3D%228%22%20width%3D%22365%22%20height%3D%22153%22%20rx%3D%228%22%20fill%3D%22%23f3f4f6%22%20stroke%3D%22%23d1d5db%22%2F%3E%3Crect%20x%3D%2248%22%20y%3D%2257%22%20width%3D%22309%22%20height%3D%2286%22%20rx%3D%225%22%20fill%3D%22%23e9d5ff%22%2F%3E%3Cpath%20d%3D%22M48%2057%20V143%22%20stroke%3D%22%239333ea%22%20stroke-width%3D%223%22%2F%3E%3Cg%20font-family%3D%22monospace%22%20font-size%3D%2217%22%3E%3Ctext%20x%3D%2220%22%20y%3D%2241%22%20fill%3D%22%239333ea%22%20font-weight%3D%22bold%22%3Ewhile%20%3Ctspan%20fill%3D%22%232563eb%22%3ETrue%3C%2Ftspan%3E%3A%3C%2Ftext%3E%3Ctext%20x%3D%2257%22%20y%3D%2288%22%20fill%3D%22%2320242c%22%3Edisplay.show\(Image.HEART\)%3C%2Ftext%3E%3Ctext%20x%3D%2257%22%20y%3D%22126%22%20fill%3D%22%2320242c%22%3Esleep\(%3Ctspan%20fill%3D%22%232563eb%22%3E1000%3C%2Ftspan%3E\)%3C%2Ftext%3E%3C%2Fg%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%239333ea%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M396%2032%20H155%20M163%2026%20L155%2032%20L163%2038%22%2F%3E%3Cpath%20d%3D%22M396%2080%20H374%20V60%20M374%2080%20V142%20M374%2060%20H365%20M374%20142%20H365%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M396%20125%20H181%20M189%20119%20L181%20125%20L189%20131%22%20fill%3D%22none%22%20stroke%3D%22%232563eb%22%20stroke-width%3D%222%22%2F%3E%3Cg%20font-size%3D%2214%22%20font-weight%3D%22600%22%3E%3Ctext%20x%3D%22405%22%20y%3D%2236%22%20fill%3D%22%239333ea%22%3EEndlosschleife%3C%2Ftext%3E%3Ctext%20x%3D%22405%22%20y%3D%2277%22%20fill%3D%22%239333ea%22%3EEinger%C3%BCckter%20Codeblock%3C%2Ftext%3E%3Ctext%20x%3D%22405%22%20y%3D%2295%22%20fill%3D%22%239333ea%22%3Ewird%20immer%20wieder%20ausgef%C3%BChrt.%3C%2Ftext%3E%3Ctext%20x%3D%22405%22%20y%3D%22121%22%20fill%3D%22%232563eb%22%3EPause%3C%2Ftext%3E%3Ctext%20x%3D%22405%22%20y%3D%22139%22%20fill%3D%22%232563eb%22%3E1000%20ms%20%3D%201%20Sekunde%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fsvg%3E)
 
-Kopieren Sie das Beispiel in Bereich ② des Editors. Ersetzen Sie die Begrüssung durch eine eigene kurze Nachricht. Lassen Sie diese zuerst im Simulator laufen und übertragen Sie das Programm dann auf Ihr Gerät.
+Bei den Programmen lernen Sie zwei neue Elemente kennen. `while` werden Sie im Praktikum noch im Detail kennenlernen.\
+Für die folgenden Übungen werden die beiden neuen Elemente hier nur kurz beschrieben:
 
-```python
-from microbit import display, Image
+`while True:` **– Endlosschleife\&#xA;**&#x41;lle eingerückten Anweisungen werden unendlich oft ausgeführt.
 
-display.scroll("Hallo 30Gc!")
-```
+`sleep()` **– Wartezeit\&#xA;**&#x44;as Programm wartet die angegebene Anzahl Millisekunden, bevor es weiterläuft. 1000 Millisekunden ( `sleep(1000)` ) entsprechen einer Sekunde.
 
-`display.scroll()` lässt den Text einmal über die LEDs laufen. Mit `display.show(Image.HEART)` können Sie anschliessend ein Herz anzeigen.
+## 1. Ihr Text auf dem Display
 
-**Test.** Drücken Sie kurz die Reset-Taste auf der Rückseite. Kann Ihr Gegenüber die Nachricht vom ersten bis zum letzten Buchstaben lesen? Läuft sie genau einmal durch?
+:::aufgabe
+<ProgressState 
+  labels={[
+        'Schritt 1',
+        'Schritt 2'
+    ]}
+>
+1. Kopieren Sie folgenden Code in den Editor im Browser. Führe Sie den Code anschliessend auf dem micro:bit aus. Dazu nutzen sie `Send to micro:bit.`
+   `display.scroll(Text)` lässt den Text, den Sie als Parameter angeben, auf der Vorderseite des micro:bit darstellen.
+   ```py live_py slim
+   from microbit import *
 
-## 2. Wer tippt die richtige Zahl? · Minute 12–23
+   display.scroll("Hallo Zusammen!")
+   ```
+2. Passen Sie den Code nun an, damit ein anderer Text angezeigt wird. Wenn sie `image.` eingeben, dann können Sie auch Bilder auswählen, die dargestellt werden.\
+   ![Unter Images. finden Sie eine Auswahl an Bildern, die dargestellt werden können. --width=520px](./images/AuswahlAnBildern.png)
+</ProgressState>
+:::
 
-Beide nennen eine Ziffer von 0 bis 9. Erst danach drückt eine Person die linke Taste A. Der micro:bit zieht eine Ziffer und zeigt sie an. Wer richtig getippt hat, erhält einen Punkt. Die Punkte zählen Sie selbst.
+## 2. Anzeige einer zufälligen Zahl oder eines zufälligen Textes
 
-```python
-from microbit import button_a, display, sleep
-from random import randint
+:::aufgabe
+Ergänzen Sie Ihr Programm nun um ein zufälliges Element. Nutzen Sie dazu randint(), um eine zufällige Zahl zu generieren.
 
-while True:
-    if button_a.was_pressed():
-        display.show("?")
-    sleep(100)
-```
+Wissen Sie noch, welchen Import Sie benötigen, damit Sie randint() verwenden können?
 
-**Ihr Auftrag.** Ersetzen Sie `display.show("?")` durch zwei gleich weit eingerückte Zeilen. Ziehen Sie mit `randint(0, 9)` eine Zahl und speichern Sie sie in der Variablen `zahl`. Zeigen Sie danach den gespeicherten Wert mit `display.show()` an.
+Sie können direkt die zufällig generierte Zahl darstellen. Sie können aber auch mit Hilfe von Verzweigungen (`if` `elif` `else)` auf unterschiedliche zufällige Zahlen reagieren und den Inhalt anpassen, der auf dem micro:bit dargestellt wird.
+:::
 
-`while True:` wiederholt den eingerückten Code fortlaufend. Übernehmen Sie diese Zeile unverändert. `was_pressed()` merkt sich auch einen kurzen Tastendruck bis zur nächsten Abfrage. `sleep(100)` wartet 100 Millisekunden. Das Spiel läuft, bis Sie das Gerät ausschalten oder ein anderes Programm übertragen.
+## 3. Wer tippt die richtige Zahl?
 
-**Test.** Übertragen Sie Ihr Programm und spielen Sie drei Runden. Halten Sie A in einer Runde kurz gedrückt. Die angezeigte Ziffer soll beim Halten gleich bleiben. Beim nächsten Druck wird neu gezogen. Dabei kann zufällig wieder dieselbe Ziffer erscheinen.
+:::aufgabe
+Schreiben Sie nun ein Programm, das eine Taste verwendet.\
+Wenn Sie auf die linke Taste (`a`) drücken, dann soll eine zufällige Zahl zwischen 0-9 angezeigt werden.
 
-## 3. Schere, Stein, Papier · Minute 23–35
+- Übernehmen Sie dazu folgenden Code
+  ```py live_py slim
+  from microbit import *
+  from random import randint
 
-Wechseln Sie, wer tippt, und verwenden Sie Ihr Programm aus Aufgabe 2 weiter. Eine Person zeigt ihr Handzeichen. Erst dann drückt die andere Person A und deckt den Spielzug des micro:bit auf.
+  while True:
+      if button_a.was_pressed(): # damit wird geprüft, ob der Button "a" gedrückt wurde. (Für den Button "b" können Sie einfach a mit b ersetzen: button_b.was_pressed()
+          display.show("?")      # => Aufgabe: Ergänzen Sie diesen Block, damit eine zufällige Zahl dargestellt wird
+      sleep(100)
+  ```
+- Ergänzen Sie den Code so, damit eine zufällige Zahl zwischen 0-9 angezeigt wird.
+- Machen Sie eine kurze Spielerunde: Sie raten eine Zahl zwischen 0-9 und prüfen dann, ob Sie richtig getippt haben.
+- Wie gross ist die Wahrscheinlichkeit, dass Sie korrekt tippen?
+:::
 
-**Ihr Auftrag.** Ergänzen Sie beim Import aus `microbit` den Namen `Image`. Ziehen Sie pro Tastendruck **einmal** eine Zahl von 1 bis 3. Verwenden Sie die Variable `zahl` aus Aufgabe 2. Entscheiden Sie danach mit `if`, `elif` und `else`, welches Bild `display.show()` anzeigt.
+## 3. Schere, Stein, Papier
 
-| Zahl | Spielzug | Bild |
-| --- | --- | --- |
-| 1 | Schere | `Image.SCISSORS` |
-| 2 | Stein | `Image.SQUARE_SMALL` |
-| 3 | Papier | `Image.SQUARE` |
+:::aufgabe
+Nun setzen Sie das Spiel "Schere, Stein, Papier" um.\
+Dazu soll zufällig das Symbol für Schere, Stein oder Papier angezeigt werden, wenn Sie den Button "a" drücken.
 
-**Test.** Ersetzen Sie die Zufallsziehung vorübergehend durch `zahl = 1`. Starten Sie den Simulator und drücken Sie A. Erscheint die Schere? Wiederholen Sie den Test mit 2 und 3 und vergleichen Sie die Bilder mit der Tabelle. Setzen Sie danach die Zufallsziehung wieder ein, übertragen Sie das Programm und spielen Sie abwechselnd gegen den micro:bit.
+<ProgressState 
+  labels={[
+        'Schritt 1',
+        'Schritt 2', 'Schritt 3'
+    ]}
+>
+1. Kopieren Sie erneut folgenden Code in den Editor im Browser.&#x20;
+   ```py live_py slim
+   from microbit import *
 
-## Spieltest oder freiwilliger Bonus · Minute 35–42
+   from microbit import *
+   from random import randint
 
-Nutzen Sie die Zeit für Ihren Spieltest. Sind zwei Teams fertig, können Sie zusammen die Funkpost ausprobieren.
+   while True:
+       if button_a.was_pressed():
+           display.show("?")
+       sleep(100)
+   ```
+2. Ergänzen Sie den Code nun so, dass eine zufällige Zahl zwischen 0 und 2 erstellt wird. Setzen Sie folgende Logik mit `if` , `elif` und `else` um. Nutzen Sie die Bilder entlang der Tabelle, um den jeweiligen Spielzug anzuzeigen.
+   | Zahl | Spielzug | Bild                 |
+   | ---- | -------- | -------------------- |
+   | 0    | Schere   | `Image.SCISSORS`     |
+   | 1    | Stein    | `Image.SQUARE_SMALL` |
+   | 2    | Papier   | `Image.SQUARE`       |
+3. Spielen Sie "Schere, Stein, Papier" gegeneinander. Jemand vom Team nutzt dazu den von Ihnen programmierten micro:bit.
+</ProgressState>
+:::
+
+## Funken und Empfangen mit dem micro:bit
+
+Jetzt können Sie entscheiden: Wollen Sie selbst noch eine Idee umsetzen oder möchten Sie mit dem micro:bit etwas senden und empfangen?
 
 ### Ein Wort funken
 
-Für diesen Versuch brauchen Sie zwei echte micro:bits. Bilden Sie ein Teampaar. Verwenden Sie in beiden Programmen dieselbe Funkgruppe. Jedes Teampaar erhält eine eigene Nummer. Ersetzen Sie die Beispielnummer `7` in beiden Programmen durch Ihre Nummer.
+Suchen Sie sich für diesen Teil eine zweite Gruppe. So kann jeweils eine Gruppe ein Signal senden und eine Gruppe kann das Signal anschliessend empfangen.
+
+:::danger
+micro:bit sendet und empängt auf unterschiedlichen Kanälen. Den Kanal definieren Sie mit: `radio.config(group=7)`. Die Zahl, die Sie nach `group=` angeben definiert Ihren Kanal. Sprechen Sie sich mit dem anderen Team kurz ab, auf welchem Kanal Sie senden und empfangen wollen.\
+Sie können Werte zwischen 0 - 255 wählen.
+:::
 
 **Erste Nachricht.** Bereiten Sie beide Programme im Editor vor. Das Empfangsteam überträgt sein Programm zuerst. Sobald `R` auf dem Gerät erscheint, gibt es dem Sendeteam ein Zeichen. Jetzt überträgt das Sendeteam sein Programm. Beim Start sendet es das gewählte Wort einmal.
 
 <details>
-<summary>Startprogramm für den Sender</summary>
+<summary>Startprogramm zum funken</summary>
 
 ```python
-from microbit import display
+from microbit import *
 import radio
 
-radio.on()
-radio.config(group=7)
-radio.send("SALU")
-display.show("S")
+while True:
+    radio.send("Hey")
+    display.show("Hey")
+    sleep(1000)
 ```
 
-Wählen Sie anstelle von `"SALU"` ein eigenes kurzes Wort ohne Umlaute. Falls nichts ankommt, drücken Sie am Sender kurz Reset, um erneut zu senden.
+Wählen Sie anstelle von `"Hey"` ein eigenes kurzes Wort ohne Umlaute.&#x20;
 
 </details>
 
 <details>
-<summary>Startprogramm für den Empfänger</summary>
+<summary>Startprogramm zum empfangen</summary>
 
 ```python
-from microbit import display, sleep
+from microbit import *
 import radio
 
 radio.on()
-radio.config(group=7)
-display.show("R")
-
 while True:
-    nachricht = radio.receive()
-    if nachricht is not None:
-        display.scroll(nachricht)
-    sleep(100)
+    message = radio.receive()
+    if message:
+        display.scroll(message)
 ```
 
-`radio.receive()` holt die nächste eingegangene Nachricht. `None` bedeutet, dass das Postfach gerade leer ist. Der Empfänger bleibt bereit, bis Sie ein anderes Programm übertragen oder das Gerät ausschalten.
+`radio.receive()` holt die nächste eingegangene Nachricht.
 
 </details>
 
-**Test.** Das Empfangsteam liest das angezeigte Wort laut vor. Stimmt es mit dem Wort im Sendeprogramm überein?
+**Test:** Das Empfangsteam liest das angezeigte Wort laut vor. Stimmt es mit dem Wort im Sendeprogramm überein?
 
-### Noch Zeit? Funk per Taste
+:::info
+Befolgen Sie diese Checkliste, falls das Signal nicht empfangen wird:
 
-Beide Teams bauen das **Empfängerprogramm** um. Importieren Sie zusätzlich `button_a` und `button_b` aus `microbit`. Ergänzen Sie in der Schleife zwei Tastenabfragen, wie Sie sie aus dem Zahlentipp kennen.
+- Haben Sie für beide micro:bits denselben Kanal programmiert? `radio.config(group=?)` (abgemachter Wert anstelle von ?)
+- Haben Sie den Code auf beiden micro:bits neu übertragen?
+:::
 
-- **A drücken:** Senden Sie Ihr Wort mit `radio.send()`.
-- **B drücken:** Verschieben Sie `radio.receive()` und die Auswertung der Nachricht in diesen Zweig. Zeigen Sie die nächste Nachricht als Laufschrift an. Bei leerem Postfach soll ein Strich erscheinen.
+### Haben Sie noch Zeit? Dann Funken Sie per Tastendruck.
 
-**Test.** Starten Sie beide Geräte mit dem umgebauten Programm. Drücken Sie zuerst B am Empfänger. Senden Sie dann mit A vom anderen Gerät und drücken Sie am Empfänger erneut B. Erscheint zuerst der Strich und danach das richtige Wort? Tauschen Sie die Rollen.
-
-## Abschluss · Minute 42–45
-
-Zeigen Sie einander die passenden Zeilen aus Aufgabe 1 und 2. Was passiert einmal beim Start, was wird während des Zahlenspiels immer wieder geprüft und was passiert genau einmal pro Tastendruck?
+Jetzt bauen wir das Programm um, damit Sie zwei unterschiedliche Nachrichten funken können.\
+Nutzen Sie erneut den Code, der Überprüft, ob der `button_a` oder der `button_b` gedrückt wurden.\
+Nutzen Sie `if` und `else` um jeweils eine unterschiedliche Nachricht zu verschicken.\
+\
+Prüfen Sie anschliessend mit beiden micro:bits, dass Ihr Code funktioniert.\
+um. Importieren Sie zusätzlich `button_a` und `button_b` aus `microbit`. Ergänzen Sie in der Schleife zwei Tastenabfragen, wie Sie sie aus dem Zahlentipp kennen.
