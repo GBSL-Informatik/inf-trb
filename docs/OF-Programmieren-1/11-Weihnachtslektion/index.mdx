@@ -63,9 +63,9 @@ Denken Sie daran, dass Sie Ihren Code erneut an den micro:bit senden, wenn Sie A
 Bei den Programmen lernen Sie zwei neue Elemente kennen. `while` werden Sie im Praktikum noch im Detail kennenlernen.\
 Für die folgenden Übungen werden die beiden neuen Elemente hier nur kurz beschrieben:
 
-`while True:` **– Endlosschleife\&#xA;**&#x41;lle eingerückten Anweisungen werden unendlich oft ausgeführt.
+`while True:` **– Endlosschleife:** Alle eingerückten Anweisungen werden unendlich oft ausgeführt.
 
-`sleep()` **– Wartezeit\&#xA;**&#x44;as Programm wartet die angegebene Anzahl Millisekunden, bevor es weiterläuft. 1000 Millisekunden ( `sleep(1000)` ) entsprechen einer Sekunde.
+`sleep()` **– Wartezeit:** Das Programm wartet die angegebene Anzahl Millisekunden, bevor es weiterläuft. 1000 Millisekunden ( `sleep(1000)` ) entsprechen einer Sekunde.
 
 ## 1. Ihr Text auf dem Display
 
@@ -81,7 +81,8 @@ Für die folgenden Übungen werden die beiden neuen Elemente hier nur kurz besch
    ```py live_py slim
    from microbit import *
 
-   display.scroll("Hallo Zusammen!")
+   while True:
+       display.scroll("Hallo Zusammen!")
    ```
 2. Passen Sie den Code nun an, damit ein anderer Text angezeigt wird. Wenn sie `image.` eingeben, dann können Sie auch Bilder auswählen, die dargestellt werden.\
    ![Unter Images. finden Sie eine Auswahl an Bildern, die dargestellt werden können. --width=520px](./images/AuswahlAnBildern.png)
@@ -169,7 +170,7 @@ Sie können Werte zwischen 0 - 255 wählen.
 **Erste Nachricht.** Bereiten Sie beide Programme im Editor vor. Das Empfangsteam überträgt sein Programm zuerst. Sobald `R` auf dem Gerät erscheint, gibt es dem Sendeteam ein Zeichen. Jetzt überträgt das Sendeteam sein Programm. Beim Start sendet es das gewählte Wort einmal.
 
 <details>
-<summary>Startprogramm zum funken</summary>
+<summary>Startprogramm zum Funken</summary>
 
 ```python
 from microbit import *
@@ -186,7 +187,7 @@ Wählen Sie anstelle von `"Hey"` ein eigenes kurzes Wort ohne Umlaute.&#x20;
 </details>
 
 <details>
-<summary>Startprogramm zum empfangen</summary>
+<summary>Startprogramm zum Empfangen</summary>
 
 ```python
 from microbit import *
