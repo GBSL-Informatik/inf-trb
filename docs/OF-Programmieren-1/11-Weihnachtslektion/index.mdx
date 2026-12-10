@@ -84,8 +84,16 @@ Für die folgenden Übungen werden die beiden neuen Elemente hier nur kurz besch
    while True:
        display.scroll("Hallo Zusammen!")
    ```
-2. Passen Sie den Code nun an, damit ein anderer Text angezeigt wird. Wenn sie `image.` eingeben, dann können Sie auch Bilder auswählen, die dargestellt werden.\
+2. Passen Sie den Code nun an, damit ein anderer Text angezeigt wird. Wenn sie `image.` eingeben, dann können Sie auch Bilder auswählen, die dargestellt werden. Hier eine Möglichkeit: `display.show(Image.SCISSORS)`\
    ![Unter Images. finden Sie eine Auswahl an Bildern, die dargestellt werden können. --width=520px](./images/AuswahlAnBildern.png)
+   \
+   Falls Sie unsicher sind mit den Bildern, dann können Sie auch diesen Code übernehmen und dann unterschiedliche Bilder testen:
+   ```py live_py slim
+   from microbit import *
+
+   while True:
+       display.show(Image.SCISSORS)
+   ```
 </ProgressState>
 :::
 
@@ -134,8 +142,6 @@ Dazu soll zufällig das Symbol für Schere, Stein oder Papier angezeigt werden, 
 >
 1. Kopieren Sie erneut folgenden Code in den Editor im Browser.&#x20;
    ```py live_py slim
-   from microbit import *
-
    from microbit import *
    from random import randint
 
